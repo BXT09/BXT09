@@ -4,7 +4,7 @@
     <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Gothic Divider" />
   </p>
 
-  <h1>♱ Olá, bem-vindo ao meu santuário | Bernardo 👋 ♱</h1>
+  <h1>♱ Olá, bem-vindo ao meu santuário | Bernardo ☿ ♱</h1>
   <p><strong>Desenvolvedor Back-End & Web • Java & Spring Boot</strong></p>
 
   <p>
